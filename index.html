@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#fff5de" />
+    <meta
+      name="description"
+      content="Aditya Goyal is a college student from Rajasthan, India, learning RAG, LLMs and cybersecurity. Explore his projects and hackathons."
+    />
+    <title>
+      Aditya Goyal — Student Developer
+    </title>
+    <link rel="icon" href="assets/cat.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/fonts/InstrumentSerif-Italic.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="scene.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body id="top">
+    <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M5 19 19 5M6 5h13v13" />
+      </symbol>
+      <symbol id="down" viewBox="0 0 24 24">
+        <path d="M12 3v17m-7-7 7 7 7-7" />
+      </symbol>
+      <symbol id="file" viewBox="0 0 24 24">
+        <path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h5" />
+      </symbol>
+      <symbol id="download" viewBox="0 0 24 24">
+        <path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5" />
+      </symbol>
+      <symbol id="git" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2.14c-3.2.7-3.87-1.35-3.87-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.09 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.95.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.51-1.47.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.76.12 3.05a4.5 4.5 0 0 1 1.18 3.09c0 4.42-2.69 5.39-5.26 5.68.42.36.78 1.06.78 2.14v3.15c0 .31.21.68.79.56A11.5 11.5 0 0 0 12 .8Z"
+        />
+      </symbol>
+      <symbol id="code" viewBox="0 0 24 24">
+        <path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16" />
+      </symbol>
+    </svg>
+    <a class="skip" href="#work">Skip to projects</a>
+    <header>
+      <a class="brand" href="#top"
+        ><img src="assets/cat.svg" width="34" height="31" alt="" />AdityaG</a
+      >
+      <button
+        class="menu"
+        hidden
+        aria-controls="navigation"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <i></i><i></i>
+      </button>
+      <nav id="navigation" aria-label="Main">
+        <a href="#about">About</a><a href="#work">Work</a
+        ><a href="#hackathons">Hackathons</a><a href="#contact">Contact</a>
+      </nav>
+      <a
+        class="pill resume"
+        href="assets/Aditya-Goyal-Resume.pdf"
+        target="_blank"
+        rel="noopener"
+        aria-label="View résumé (PDF, new tab)"
+        >Résumé <svg><use href="#arrow" /></svg
+      ></a>
+    </header>
+    <main>
+      <section class="hero" aria-label="Introduction">
+        <canvas id="landscape" aria-hidden="true"></canvas>
+        <div class="intro">
+          <div class="availability"><i></i>Open to internships</div>
+          <h1>
+            Hi, I’m <em>Aditya<span>.</span></em>
+          </h1>
+          <p>
+            Student developer learning RAG, LLMs<br
+              class="wide"
+            />
+            and cybersecurity, from Rajasthan, India.
+          </p>
+          <div class="actions">
+            <a href="#work" class="pill filled"
+              >View work <svg><use href="#down" /></svg
+            ></a>
+            <a href="https://github.com/goyaladitay11" class="pill"
+              ><svg><use href="#git" /></svg>GitHub</a
+            >
+          </div>
+        </div>
+        <a class="scroll" href="#about"
+          >Scroll to explore <svg><use href="#down" /></svg
+        ></a>
+        <button id="motion" hidden aria-label="Pause animation">
+          <svg viewBox="0 0 24 24">
+            <path d="M8 5v14m8-14v14" />
+            <path d="m6 4 13 8-13 8z" />
+          </svg>
+        </button>
+      </section>
+
+      <section id="about" class="about">
+        <div class="wrap">
+          <h2 class="label reveal">About me</h2>
+          <p class="bio">
+            <span>I’m Aditya Goyal, a first-semester college student.</span>
+            <span>I’m learning and researching RAG and LLMs.</span>
+            <span>On the side, I study cybersecurity on my own.</span>
+          </p>
+          <p class="contributor reveal">Open-source contributor</p>
+          <a
+            class="download reveal"
+            href="assets/Aditya-Goyal-Resume.pdf"
+            download
+            ><svg><use href="#file" /></svg>Download résumé <small>PDF</small
+            ><svg><use href="#download" /></svg
+          ></a>
+        </div>
+      </section>
+      <section class="wrap block" id="work">
+        <div class="heading reveal">
+          <h2>Selected <em>work</em></h2>
+          <a href="https://github.com/goyaladitay11?tab=repositories"
+            >All repositories <svg><use href="#arrow" /></svg
+          ></a>
+        </div>
+        <div class="projects single">
+          <article class="reveal">
+            <a
+              class="preview"
+              href="https://github.com/jaydeep83721-dev/easeSTU-aws-learning-analytics"
+              aria-label="View easeSTU on GitHub"
+              ><img
+                src="assets/easestu.jpg"
+                alt="easeSTU classroom dashboard landing page"
+                loading="lazy"
+                width="1200"
+                height="740"
+            /></a>
+            <div class="row">
+              <h3>easeSTU</h3>
+              <a
+                href="https://github.com/jaydeep83721-dev/easeSTU-aws-learning-analytics"
+                >Code <svg><use href="#arrow" /></svg
+              ></a>
+            </div>
+            <p>
+              A dashboard that turns paper test results into a breakdown of
+              which topics a class needs to revisit.
+            </p>
+            <small>Next.js · TypeScript · Python · AWS</small>
+          </article>
+        </div>
+      </section>
+      <section class="wrap block" id="hackathons">
+        <h2 class="reveal">Hackathon <em>projects</em></h2>
+        <a
+          class="event reveal"
+          href="https://github.com/jaydeep83721-dev/easeSTU-aws-learning-analytics"
+        >
+          <svg><use href="#code" /></svg>
+          <div>
+            <h3>AWS First Commit 2026</h3>
+            <p>
+              Our team built a tool that shows teachers where students struggled
+              on a paper test, with AWS handling sign-in, scoring, and class
+              results.
+            </p>
+          </div>
+          <b>easeSTU</b><svg><use href="#arrow" /></svg>
+        </a>
+        <a
+          class="event reveal"
+          href="https://recocare-sih-prototype.vercel.app"
+        >
+          <svg><use href="#code" /></svg>
+          <div>
+            <h3>Smart India Hackathon</h3>
+            <p>
+              Our team prototyped five connected portals that walk through a
+              hospital visit from the perspectives of the patient, receptionist,
+              doctor, lab, and administrator.
+            </p>
+          </div>
+          <b>RecOCare</b><svg><use href="#arrow" /></svg>
+        </a>
+      </section>
+      <footer id="contact">
+        <div class="wrap">
+          <img
+            src="assets/cat.svg"
+            width="50"
+            height="46"
+            alt=""
+            loading="lazy"
+          />
+          <h2 class="reveal">Let’s <em>talk.</em></h2>
+          <a class="email" href="https://www.linkedin.com/in/goyaladitya11"
+            >LinkedIn <svg><use href="#arrow" /></svg
+          ></a>
+          <div class="foot">
+            <span>© 2026 Aditya Goyal</span>
+            <a href="https://github.com/goyaladitay11"
+              >GitHub <svg><use href="#arrow" /></svg
+            ></a>
+            <a href="assets/Aditya-Goyal-Resume.pdf" download
+              >Résumé <svg><use href="#download" /></svg
+            ></a>
+            <a href="#top">Back to top ↑</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
